@@ -20,7 +20,7 @@ Persian Transliterator helps users type Persian text on Latin keyboards without 
 Babak Bandpey — [cocode.dk](https://cocode.dk) | [LinkedIn](https://linkedin.com/in/babakbandpey)
 
 ## License
-Apache-2.0
+MITNC-1.0
 
 ## License
 
